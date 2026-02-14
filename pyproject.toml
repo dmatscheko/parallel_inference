@@ -1,0 +1,9 @@
+[project]
+name = "parallel-inference"
+version = "0.1.0"
+description = "Just a script to run parallel inference on a model."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=2.21.0",
+]
