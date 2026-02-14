@@ -1,4 +1,4 @@
-# Vibecoded Parallel Code Executioner (💀🗡️) .. Ah No, Executor
+# Slopcoded Parallel Code Executioner (💀🗡️) .. Ah No, Executor
 
 Just run:
 ```sh
